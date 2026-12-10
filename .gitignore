@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+android/app/build
+android/.gradle
+android/local.properties
+*.log
+
+# Yerel
+tsconfig.tsbuildinfo
+.claude/
+.netlify/
