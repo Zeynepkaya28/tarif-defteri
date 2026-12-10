@@ -3,6 +3,17 @@
 Web + Android tarif paylaşım uygulaması. React + TypeScript + Vite + Tailwind, Capacitor (Android),
 react-pageflip (defter), three.js / @react-three/fiber (açılış sahnesi), framer-motion, Supabase.
 
+**Canlı site:** https://tarif-defteri-3dsl.netlify.app
+
+## Yayınlama (Netlify)
+
+Site Netlify'da `tarif-defteri-3dsl` projesi olarak yayında. Derleme ayarları `netlify.toml` içinde
+(`npm run build` → `dist/`, tek sayfa uygulama yönlendirmesi). Netlify'da şu ortam değişkenleri tanımlı:
+`VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`.
+
+Google girişi için Supabase → Authentication → URL Configuration'da hem **Site URL** hem
+**Redirect URLs** alanına `https://tarif-defteri-3dsl.netlify.app` eklenmeli.
+
 ## Çalıştırma
 
 ```bash
